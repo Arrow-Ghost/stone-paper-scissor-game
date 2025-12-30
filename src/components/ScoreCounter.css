@@ -1,0 +1,69 @@
+.score-counter {
+  margin-bottom: 40px;
+}
+
+.score-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.score-item {
+  text-align: center;
+}
+
+.score-label {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.score-value {
+  font-size: 3rem;
+  font-weight: bold;
+  padding: 15px 30px;
+  border-radius: 10px;
+  min-width: 100px;
+}
+
+.player-score {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.computer-score {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.score-separator {
+  font-size: 2rem;
+  color: #999;
+  font-weight: bold;
+}
+
+.reset-button {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.reset-button:hover {
+  background: #ff5252;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 107, 0.4);
+}
+
+.reset-button:active {
+  transform: translateY(0);
+}
+
